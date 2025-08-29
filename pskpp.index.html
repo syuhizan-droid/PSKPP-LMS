@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Rasmi PSKPP 2025</title>
+    <!-- Muat turun Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;700;900&display=swap');
+        
+        /* Font-font menarik */
+        .font-bebas {
+            font-family: 'Bebas Neue', sans-serif;
+        }
+        .font-montserrat {
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        /* Gaya untuk latar belakang portal */
+        .bg-black-theme {
+            background-color: #000000;
+        }
+
+        /* Kelas untuk menyembunyikan halaman */
+        .page {
+            display: none;
+        }
+        .page.active {
+            display: block;
+        }
+        
+        /* Kelas untuk menyembunyikan sub-halaman */
+        .sub-page {
+            display: none;
+        }
+        .sub-page.active {
+            display: block;
+        }
+
+        /* Gaya untuk responsif jadual */
+        .table-container {
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+        }
+        thead tr {
+            background-color: #f6d148;
+            color: #000000;
+            text-transform: uppercase;
+        }
+        tbody tr {
+            border-bottom: 1px solid #4a5568;
+        }
+        tbody tr:nth-of-type(even) {
+            background-color: #1a202c;
+        }
+        tbody tr:hover {
+            background-color: #2d3748;
+        }
+    </style>
+</head>
+<body class="bg-black-theme font-montserrat text-white">
+
+    <!-- Halaman Menu Utama -->
+    <header id="main-menu-page" class="page active h-screen flex flex-col justify-center items-center text-center p-4">
+        <div class="content-container">
+            <!-- Tajuk utama (Headline) dengan tulisan hitam dan kuning -->
+            <h1 class="font-bebas text-5xl sm:text-7xl lg:text-8xl tracking-wider leading-none mb-4">
+                <span class="text-white">PERSATUAN SUKAN</span> 
+                <span class="text-yellow-400">KEBUDAYAAN</span> 
+                <span class="text-white">PERKHIDMATAN</span>
+            </h1>
+            <h2 class="font-bebas text-4xl sm:text-6xl lg:text-7xl tracking-wider leading-none mb-4 text-white">
+                PENDIDIKAN KALI KE-52
+            </h2>
+            <p class="font-bebas text-2xl sm:text-4xl lg:text-5xl tracking-wide leading-none text-yellow-400 mb-8">
+                NEGERI PERAK TAHUN 2025
+            </p>
+
+            <!-- Menu Navigasi di bahagian bawah tajuk utama -->
+            <nav class="bg-gray-800 bg-opacity-70 backdrop-blur-sm p-4 rounded-full mt-10 shadow-lg">
+                <ul class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-8 text-sm sm:text-base lg:text-lg">
+                    <li><button data-page="sukan-page" class="page-link text-white hover:text-yellow-400 transition duration-300 font-bold">SUKAN DAN PERMAINAN</button></li>
+                    <li><button data-page="jadual-page" class="page-link text-white hover:text-yellow-400 transition duration-300 font-bold">JADUAL PERLAWANAN</button></li>
+                    <li><button data-page="keputusan-page" class="page-link text-white hover:text-yellow-400 transition duration-300 font-bold">KEPUTUSAN PERLAWANAN</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Halaman Sukan dan Permainan -->
+    <section id="sukan-page" class="page py-16 px-4 sm:px-8">
+        <main class="container mx-auto">
+            <h3 class="font-bebas text-4xl text-center text-white mb-8">SUKAN DAN PERMAINAN</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- KAD BOLA SEPAK -->
+                <div class="bg-gray-900 rounded-lg shadow-inner p-6">
+                    <h5 class="font-bold text-2xl mb-2 text-yellow-400">Bola Sepak</h5>
+                    <p class="font-bold text-lg text-white mt-4 mb-4">Senarai Pasukan</p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-300 mb-6">
+                        <li>SMK Seri Perak</li>
+                        <li>SMK Taiping Jaya</li>
+                        <li>SMK Kamunting</li>
+                        <li>SMK Raja Chulan</li>
+                    </ul>
+                </div>
+                <!-- KAD BADMINTON -->
+                <div class="bg-gray-900 rounded-lg shadow-inner p-6">
+                    <h5 class="font-bold text-2xl mb-2 text-yellow-400">Badminton</h5>
+                    <p class="font-bold text-lg text-white mt-4 mb-4">Senarai Pasukan</p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-300 mb-6">
+                        <li>MRSM Taiping</li>
+                        <li>SM Sains Raja Tun Azlan Shah</li>
+                        <li>SM Vokasional Taiping</li>
+                        <li>Kolej Vokasional Taiping</li>
+                    </ul>
+                </div>
+                <!-- KAD BOLING -->
+                <div class="bg-gray-900 rounded-lg shadow-inner p-6">
+                    <h5 class="font-bold text-2xl mb-2 text-yellow-400">Boling</h5>
+                    <p class="font-bold text-lg text-white mt-4 mb-4">Senarai Pasukan</p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-300 mb-6">
+                        <li>SMK St. George</li>
+                        <li>SMK Convent</li>
+                        <li>SMK King Edward VII</li>
+                        <li>SMK Treacher Methodist</li>
+                    </ul>
+                </div>
+                <!-- KAD CATUR -->
+                <div class="bg-gray-900 rounded-lg shadow-inner p-6">
+                    <h5 class="font-bold text-2xl mb-2 text-yellow-400">Catur</h5>
+                    <p class="font-bold text-lg text-white mt-4 mb-4">Senarai Peserta</p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-300 mb-6">
+                        <li>Individu A - Cikgu Rosli</li>
+                        <li>Individu B - Cikgu Lim</li>
+                        <li>Individu C - Cikgu Suraya</li>
+                        <li>Individu D - Cikgu Muthu</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Butang kembali ke menu utama dari halaman sukan -->
+            <div class="text-center mt-8">
+                <button data-page="main-menu-page" class="page-link bg-yellow-400 text-black font-bold py-2 px-6 rounded-full hover:bg-yellow-500 transition duration-300">Kembali ke Menu Utama</button>
+            </div>
+        </main>
+    </section>
+
+    <!-- Halaman Jadual Perlawanan -->
+    <section id="jadual-page" class="page py-16 px-4 sm:px-8">
+        <main class="container mx-auto">
+            <h3 class="font-bebas text-4xl text-center text-white mb-8">JADUAL PERLAWANAN</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- KAD BOLA SEPAK -->
+                <div class="bg-gray-900 rounded-lg shadow-inner p-6">
+                    <h5 class="font-bold text-2xl mb-2 text-yellow-400">Bola Sepak</h5>
+                    <p class="font-bold text-lg text-white mt-4 mb-4">Senarai Pasukan</p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-300 mb-6">
+                        <li>SMK Seri Perak</li>
+                        <li>SMK Taiping Jaya</li>
+                        <li>SMK Kamunting</li>
+                        <li>SMK Raja Chulan</li>
+                    </ul>
+                    <div class="flex justify-center mt-4">
+                         <button data-game="bola-sepak-jadual" class="show-schedule-btn bg-yellow-400 text-black font-bold py-2 px-4 rounded-full hover:bg-yellow-500 transition duration-300">Lihat Jadual</button>
+                    </div>
+                </div>
+                <!-- KAD BADMINTON -->
+                <div class="bg-gray-900 rounded-lg shadow-inner p-6">
+                    <h5 class="font-bold text-2xl mb-2 text-yellow-400">Badminton</h5>
+                    <p class="font-bold text-lg text-white mt-4 mb-4">Senarai Pasukan</p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-300 mb-6">
+                        <li>MRSM Taiping</li>
+                        <li>SM Sains Raja Tun Azlan Shah</li>
+                        <li>SM Vokasional Taiping</li>
+                        <li>Kolej Vokasional Taiping</li>
+                    </ul>
+                    <div class="flex justify-center mt-4">
+                         <button data-game="badminton-jadual" class="show-schedule-btn bg-yellow-400 text-black font-bold py-2 px-4 rounded-full hover:bg-yellow-500 transition duration-300">Lihat Jadual</button>
+                    </div>
+                </div>
+                <!-- KAD BOLING -->
+                <div class="bg-gray-900 rounded-lg shadow-inner p-6">
+                    <h5 class="font-bold text-2xl mb-2 text-yellow-400">Boling</h5>
+                    <p class="font-bold text-lg text-white mt-4 mb-4">Senarai Pasukan</p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-300 mb-6">
+                        <li>SMK St. George</li>
+                        <li>SMK Convent</li>
+                        <li>SMK King Edward VII</li>
+                        <li>SMK Treacher Methodist</li>
+                    </ul>
+                    <div class="flex justify-center mt-4">
+                         <button data-game="boling-jadual" class="show-schedule-btn bg-yellow-400 text-black font-bold py-2 px-4 rounded-full hover:bg-yellow-500 transition duration-300">Lihat Jadual</button>
+                    </div>
+                </div>
+                <!-- KAD CATUR -->
+                <div class="bg-gray-900 rounded-lg shadow-inner p-6">
+                    <h5 class="font-bold text-2xl mb-2 text-yellow-400">Catur</h5>
+                    <p class="font-bold text-lg text-white mt-4 mb-4">Senarai Peserta</p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-300 mb-6">
+                        <li>Individu A - Cikgu Rosli</li>
+                        <li>Individu B - Cikgu Lim</li>
+                        <li>Individu C - Cikgu Suraya</li>
+                        <li>Individu D - Cikgu Muthu</li>
+                    </ul>
+                    <div class="flex justify-center mt-4">
+                         <button data-game="catur-jadual" class="show-schedule-btn bg-yellow-400 text-black font-bold py-2 px-4 rounded-full hover:bg-yellow-500 transition duration-300">Lihat Jadual</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KONTENA UNTUK PAPARAN JADUAL SUKAN -->
+            <div id="jadual-results-container" class="mt-12 hidden">
+                <div class="bg-gray-900 rounded-xl shadow-xl p-6 sm:p-10">
+                    <h4 id="jadual-title" class="font-bebas text-3xl text-center text-yellow-400 mb-6"></h4>
+                    
+                    <!-- JADUAL BOLA SEPAK -->
+                    <div id="bola-sepak-jadual" class="sub-page table-container">
+                        <table class="bg-gray-800 rounded-lg shadow-md">
+                            <thead>
+                                <tr class="bg-yellow-400 text-black uppercase text-sm leading-normal">
+                                    <th class="py-3 px-6 text-left">Tarikh</th>
+                                    <th class="py-3 px-6 text-left">Masa</th>
+                                    <th class="py-3 px-6 text-left">Perlawanan</th>
+                                    <th class="py-3 px-6 text-left">Lokasi</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-gray-300 text-sm font-light">
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">12 Sept 2025</td>
+                                    <td class="py-3 px-6 text-left">9:00 AM</td>
+                                    <td class="py-3 px-6 text-left">SMK Seri Perak vs SMK Taiping Jaya</td>
+                                    <td class="py-3 px-6 text-left">Padang Kompleks Sukan Taiping</td>
+                                </tr>
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">12 Sept 2025</td>
+                                    <td class="py-3 px-6 text-left">10:30 AM</td>
+                                    <td class="py-3 px-6 text-left">SMK Kamunting vs SMK Raja Chulan</td>
+                                    <td class="py-3 px-6 text-left">Padang Kompleks Sukan Taiping</td>
+                                </tr>
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">13 Sept 2025</td>
+                                    <td class="py-3 px-6 text-left">9:00 AM</td>
+                                    <td class="py-3 px-6 text-left">SMK Seri Perak vs SMK Kamunting</td>
+                                    <td class="py-3 px-6 text-left">Padang Kompleks Sukan Taiping</td>
+                                </tr>
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">13 Sept 2025</td>
+                                    <td class="py-3 px-6 text-left">10:30 AM</td>
+                                    <td class="py-3 px-6 text-left">SMK Taiping Jaya vs SMK Raja Chulan</td>
+                                    <td class="py-3 px-6 text-left">Padang Kompleks Sukan Taiping</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <!-- JADUAL BADMINTON -->
+                    <div id="badminton-jadual" class="sub-page table-container">
+                        <table class="bg-gray-800 rounded-lg shadow-md">
+                            <thead>
+                                <tr class="bg-yellow-400 text-black uppercase text-sm leading-normal">
+                                    <th class="py-3 px-6 text-left">Tarikh</th>
+                                    <th class="py-3 px-6 text-left">Masa</th>
+                                    <th class="py-3 px-6 text-left">Perlawanan</th>
+                                    <th class="py-3 px-6 text-left">Lokasi</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-gray-300 text-sm font-light">
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">15 Sept 2025</td>
+                                    <td class="py-3 px-6 text-left">10:00 AM</td>
+                                    <td class="py-3 px-6 text-left">MRSM Taiping vs SM Sains</td>
+                                    <td class="py-3 px-6 text-left">Dewan Sukan Arena Taiping</td>
+                                </tr>
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">15 Sept 2025</td>
+                                    <td class="py-3 px-6 text-left">11:30 AM</td>
+                                    <td class="py-3 px-6 text-left">SM Vokasional vs Kolej Vokasional</td>
+                                    <td class="py-3 px-6 text-left">Dewan Sukan Arena Taiping</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- JADUAL BOLING -->
+                    <div id="boling-jadual" class="sub-page table-container">
+                        <table class="bg-gray-800 rounded-lg shadow-md">
+                            <thead>
+                                <tr class="bg-yellow-400 text-black uppercase text-sm leading-normal">
+                                    <th class="py-3 px-6 text-left">Tarikh</th>
+                                    <th class="py-3 px-6 text-left">Masa</th>
+                                    <th class="py-3 px-6 text-left">Perlawanan</th>
+                                    <th class="py-3 px-6 text-left">Lokasi</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-gray-300 text-sm font-light">
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">17 Sept 2025</td>
+                                    <td class="py-3 px-6 text-left">2:00 PM</td>
+                                    <td class="py-3 px-6 text-left">SMK St. George vs SMK Convent</td>
+                                    <td class="py-3 px-6 text-left">Taiping Sentral Mall</td>
+                                </tr>
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">17 Sept 2025</td>
+                                    <td class="py-3 px-6 text-left">3:30 PM</td>
+                                    <td class="py-3 px-6 text-left">SMK King Edward VII vs SMK Treacher Methodist</td>
+                                    <td class="py-3 px-6 text-left">Taiping Sentral Mall</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- JADUAL CATUR -->
+                    <div id="catur-jadual" class="sub-page table-container">
+                        <table class="bg-gray-800 rounded-lg shadow-md">
+                            <thead>
+                                <tr class="bg-yellow-400 text-black uppercase text-sm leading-normal">
+                                    <th class="py-3 px-6 text-left">Tarikh</th>
+                                    <th class="py-3 px-6 text-left">Masa</th>
+                                    <th class="py-3 px-6 text-left">Perlawanan</th>
+                                    <th class="py-3 px-6 text-left">Lokasi</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-gray-300 text-sm font-light">
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">18 Sept 2025</td>
+                                    <td class="py-3 px-6 text-left">1:00 PM</td>
+                                    <td class="py-3 px-6 text-left">Cikgu Rosli vs Cikgu Lim</td>
+                                    <td class="py-3 px-6 text-left">Dewan Wawasan, PPD</td>
+                                </tr>
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">18 Sept 2025</td>
+                                    <td class="py-3 px-6 text-left">2:30 PM</td>
+                                    <td class="py-3 px-6 text-left">Cikgu Suraya vs Cikgu Muthu</td>
+                                    <td class="py-3 px-6 text-left">Dewan Wawasan, PPD</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Butang kembali ke menu jadual -->
+                    <div class="text-center mt-8">
+                        <button id="back-to-jadual-btn" class="bg-yellow-400 text-black font-bold py-2 px-6 rounded-full hover:bg-yellow-500 transition duration-300">Kembali ke Senarai Sukan</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Butang kembali ke menu utama dari halaman jadual -->
+            <div class="text-center mt-8">
+                <button data-page="main-menu-page" class="page-link bg-yellow-400 text-black font-bold py-2 px-6 rounded-full hover:bg-yellow-500 transition duration-300">Kembali ke Menu Utama</button>
+            </div>
+        </main>
+    </section>
+
+    <!-- Halaman Keputusan Perlawanan -->
+    <section id="keputusan-page" class="page py-16 px-4 sm:px-8">
+        <main class="container mx-auto">
+            <h3 class="font-bebas text-4xl text-center text-white mb-8">KEPUTUSAN PERLAWANAN</h3>
+            <div id="sport-results-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- KAD BOLA SEPAK -->
+                <div class="bg-gray-900 rounded-lg shadow-inner p-6">
+                    <h5 class="font-bold text-2xl mb-2 text-yellow-400">Bola Sepak</h5>
+                    <p class="font-bold text-lg text-white mt-4 mb-4">Senarai Pasukan</p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-300 mb-6">
+                        <li>SMK Seri Perak</li>
+                        <li>SMK Taiping Jaya</li>
+                        <li>SMK Kamunting</li>
+                        <li>SMK Raja Chulan</li>
+                    </ul>
+                    <div class="flex justify-center mt-4">
+                        <button data-game="bola-sepak-keputusan" class="show-result-btn bg-yellow-400 text-black font-bold py-2 px-4 rounded-full hover:bg-yellow-500 transition duration-300">Lihat Keputusan</button>
+                    </div>
+                </div>
+                <!-- KAD BADMINTON -->
+                <div class="bg-gray-900 rounded-lg shadow-inner p-6">
+                    <h5 class="font-bold text-2xl mb-2 text-yellow-400">Badminton</h5>
+                    <p class="font-bold text-lg text-white mt-4 mb-4">Senarai Pasukan</p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-300 mb-6">
+                        <li>MRSM Taiping</li>
+                        <li>SM Sains Raja Tun Azlan Shah</li>
+                        <li>SM Vokasional Taiping</li>
+                        <li>Kolej Vokasional Taiping</li>
+                    </ul>
+                    <div class="flex justify-center mt-4">
+                        <button data-game="badminton-keputusan" class="show-result-btn bg-yellow-400 text-black font-bold py-2 px-4 rounded-full hover:bg-yellow-500 transition duration-300">Lihat Keputusan</button>
+                    </div>
+                </div>
+                <!-- KAD BOLING -->
+                <div class="bg-gray-900 rounded-lg shadow-inner p-6">
+                    <h5 class="font-bold text-2xl mb-2 text-yellow-400">Boling</h5>
+                    <p class="font-bold text-lg text-white mt-4 mb-4">Senarai Pasukan</p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-300 mb-6">
+                        <li>SMK St. George</li>
+                        <li>SMK Convent</li>
+                        <li>SMK King Edward VII</li>
+                        <li>SMK Treacher Methodist</li>
+                    </ul>
+                    <div class="flex justify-center mt-4">
+                        <button data-game="boling-keputusan" class="show-result-btn bg-yellow-400 text-black font-bold py-2 px-4 rounded-full hover:bg-yellow-500 transition duration-300">Lihat Keputusan</button>
+                    </div>
+                </div>
+                <!-- KAD CATUR -->
+                <div class="bg-gray-900 rounded-lg shadow-inner p-6">
+                    <h5 class="font-bold text-2xl mb-2 text-yellow-400">Catur</h5>
+                    <p class="font-bold text-lg text-white mt-4 mb-4">Senarai Peserta</p>
+                    <ul class="list-disc list-inside space-y-1 text-gray-300 mb-6">
+                        <li>Individu A - Cikgu Rosli</li>
+                        <li>Individu B - Cikgu Lim</li>
+                        <li>Individu C - Cikgu Suraya</li>
+                        <li>Individu D - Cikgu Muthu</li>
+                    </ul>
+                    <div class="flex justify-center mt-4">
+                        <button data-game="catur-keputusan" class="show-result-btn bg-yellow-400 text-black font-bold py-2 px-4 rounded-full hover:bg-yellow-500 transition duration-300">Lihat Keputusan</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KONTENA UNTUK PAPARAN KEPUTUSAN SUKAN -->
+            <div id="keputusan-results-container" class="mt-12 hidden">
+                <div class="bg-gray-900 rounded-xl shadow-xl p-6 sm:p-10">
+                    <h4 id="keputusan-title" class="font-bebas text-3xl text-center text-yellow-400 mb-6"></h4>
+                    
+                    <!-- KEPUTUSAN BOLA SEPAK -->
+                    <div id="bola-sepak-keputusan" class="sub-page table-container">
+                        <table class="bg-gray-800 rounded-lg shadow-md">
+                            <thead>
+                                <tr class="bg-yellow-400 text-black uppercase text-sm leading-normal">
+                                    <th class="py-3 px-6 text-left">Peringkat</th>
+                                    <th class="py-3 px-6 text-left">Perlawanan</th>
+                                    <th class="py-3 px-6 text-left">Keputusan</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-gray-300 text-sm font-light">
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap" rowspan="2">Suku Akhir</td>
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">SMK Seri Perak vs SMK Taiping Jaya</td>
+                                    <td class="py-3 px-6 text-left">3 - 1</td>
+                                </tr>
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">SMK Kamunting vs SMK Raja Chulan</td>
+                                    <td class="py-3 px-6 text-left">2 - 0</td>
+                                </tr>
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left" rowspan="2">Separuh Akhir</td>
+                                    <td class="py-3 px-6 text-left" colspan="2">Keputusan akan dikemaskini. Sila layari semula nanti.</td>
+                                </tr>
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left" colspan="2">Keputusan akan dikemaskini. Sila layari semula nanti.</td>
+                                </tr>
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left" rowspan="1">Akhir</td>
+                                    <td class="py-3 px-6 text-left" colspan="2">Keputusan akan dikemaskini. Sila layari semula nanti.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- KEPUTUSAN BADMINTON -->
+                    <div id="badminton-keputusan" class="sub-page table-container">
+                        <table class="bg-gray-800 rounded-lg shadow-md">
+                            <thead>
+                                <tr class="bg-yellow-400 text-black uppercase text-sm leading-normal">
+                                    <th class="py-3 px-6 text-left">Peringkat</th>
+                                    <th class="py-3 px-6 text-left">Perlawanan</th>
+                                    <th class="py-3 px-6 text-left">Keputusan</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-gray-300 text-sm font-light">
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap" rowspan="2">Separuh Akhir</td>
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">MRSM Taiping vs SM Sains</td>
+                                    <td class="py-3 px-6 text-left">2 - 0</td>
+                                </tr>
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">SM Vokasional vs Kolej Vokasional</td>
+                                    <td class="py-3 px-6 text-left">2 - 1</td>
+                                </tr>
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left" rowspan="1">Akhir</td>
+                                    <td class="py-3 px-6 text-left" colspan="2">Keputusan akan dikemaskini. Sila layari semula nanti.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                            
+                    <!-- KEPUTUSAN BOLING -->
+                    <div id="boling-keputusan" class="sub-page table-container">
+                        <table class="bg-gray-800 rounded-lg shadow-md">
+                            <thead>
+                                <tr class="bg-yellow-400 text-black uppercase text-sm leading-normal">
+                                    <th class="py-3 px-6 text-left">Peringkat</th>
+                                    <th class="py-3 px-6 text-left">Perlawanan</th>
+                                    <th class="py-3 px-6 text-left">Keputusan</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-gray-300 text-sm font-light">
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left whitespace-nowrap" rowspan="1">Akhir</td>
+                                    <td class="py-3 px-6 text-left whitespace-nowrap">SMK St. George vs SMK Convent</td>
+                                    <td class="py-3 px-6 text-left">245 - 201</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- KEPUTUSAN CATUR -->
+                    <div id="catur-keputusan" class="sub-page table-container">
+                        <table class="bg-gray-800 rounded-lg shadow-md">
+                            <thead>
+                                <tr class="bg-yellow-400 text-black uppercase text-sm leading-normal">
+                                    <th class="py-3 px-6 text-left">Peringkat</th>
+                                    <th class="py-3 px-6 text-left">Perlawanan</th>
+                                    <th class="py-3 px-6 text-left">Keputusan</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-gray-300 text-sm font-light">
+                                <tr class="border-b border-gray-700 hover:bg-gray-700">
+                                    <td class="py-3 px-6 text-left" rowspan="1">Keputusan</td>
+                                    <td class="py-3 px-6 text-left" colspan="2">Keputusan akan dikemaskini. Sila layari semula nanti.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Butang kembali ke menu keputusan -->
+                    <div class="text-center mt-8">
+                        <button id="back-to-keputusan-btn" class="bg-yellow-400 text-black font-bold py-2 px-6 rounded-full hover:bg-yellow-500 transition duration-300">Kembali ke Senarai Sukan</button>
+                    </div>
+                </div>
+            </div>
+                    
+            <!-- Butang kembali ke menu utama dari halaman keputusan -->
+            <div class="text-center mt-8">
+                <button data-page="main-menu-page" class="page-link bg-yellow-400 text-black font-bold py-2 px-6 rounded-full hover:bg-yellow-500 transition duration-300">Kembali ke Menu Utama</button>
+            </div>
+        </main>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 text-center p-4">
+        <p>&copy; 2025 PSKPP Negeri Perak. Hak Cipta Terpelihara.</p>
+    </footer>
+
+    <script>
+        // Fungsi untuk menukar halaman utama
+        function showPage(pageId) {
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            document.getElementById(pageId).classList.add('active');
+        }
+
+        // Fungsi untuk menukar paparan sub-halaman jadual
+        function showScheduleSubPage(game) {
+            document.querySelectorAll('#jadual-results-container .sub-page').forEach(subPage => subPage.classList.remove('active'));
+            document.getElementById('jadual-results-container').classList.remove('hidden');
+            document.getElementById(game).classList.add('active');
+            const gameTitle = game.split('-')[0].charAt(0).toUpperCase() + game.split('-')[0].slice(1);
+            document.getElementById('jadual-title').textContent = `Jadual ${gameTitle}`;
+        }
+
+        // Fungsi untuk menukar paparan sub-halaman keputusan
+        function showResultSubPage(game) {
+            // Sembunyikan senarai sukan utama dan paparkan kontena keputusan
+            document.getElementById('sport-results-list').classList.add('hidden');
+            document.getElementById('keputusan-results-container').classList.remove('hidden');
+
+            // Sembunyikan semua sub-halaman keputusan dan hanya paparkan yang berkaitan
+            document.querySelectorAll('#keputusan-results-container .sub-page').forEach(subPage => {
+                subPage.classList.remove('active');
+            });
+            const subPageElement = document.getElementById(game);
+            if (subPageElement) {
+                subPageElement.classList.add('active');
+            }
+
+            // Kemas kini tajuk
+            const gameTitle = game.split('-')[0].charAt(0).toUpperCase() + game.split('-')[0].slice(1);
+            document.getElementById('keputusan-title').textContent = `Keputusan ${gameTitle}`;
+        }
+
+        // Tambah event listener untuk pautan halaman utama
+        document.querySelectorAll('.page-link').forEach(button => {
+            button.addEventListener('click', () => {
+                // Sembunyikan kontena sub-halaman jika ada
+                document.getElementById('jadual-results-container').classList.add('hidden');
+                document.getElementById('keputusan-results-container').classList.add('hidden');
+                // Pastikan senarai sukan keputusan kelihatan
+                document.getElementById('sport-results-list').classList.remove('hidden');
+
+                showPage(button.dataset.page);
+            });
+        });
+
+        // Tambah event listener untuk butang jadual sukan
+        document.querySelectorAll('.show-schedule-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                const game = button.dataset.game;
+                showScheduleSubPage(game);
+            });
+        });
+
+        // Tambah event listener untuk butang keputusan sukan
+        document.querySelectorAll('.show-result-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                const game = button.dataset.game;
+                showResultSubPage(game);
+            });
+        });
+
+        // Tambah event listener untuk butang "Kembali ke Senarai Jadual"
+        document.getElementById('back-to-jadual-btn').addEventListener('click', () => {
+            document.getElementById('jadual-results-container').classList.add('hidden');
+        });
+
+        // Tambah event listener untuk butang "Kembali ke Senarai Keputusan"
+        document.getElementById('back-to-keputusan-btn').addEventListener('click', () => {
+            // Sembunyikan kontena keputusan dan paparkan senarai sukan semula
+            document.getElementById('keputusan-results-container').classList.add('hidden');
+            document.getElementById('sport-results-list').classList.remove('hidden');
+        });
+
+        // Tunjukkan halaman utama secara default apabila halaman dimuat
+        window.addEventListener('load', () => {
+            showPage('main-menu-page');
+        });
+    </script>
+</body>
+</html>
